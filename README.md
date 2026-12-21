@@ -1,2 +1,0 @@
-# sandbox
-repository di prova
